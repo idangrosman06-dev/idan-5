@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>🌸</title>
+  <style>
+    :root{
+      --bg1:#fff2f7;
+      --bg2:#ffe6ef;
+      --card:#ffffffcc;
+      --txt:#1f2937;
+      --muted:#6b7280;
+      --pink:#ff4d7d;
+      --pink2:#ff1f68;
+      --green:#3cb371;
+      --green2:#2e8b57;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0; min-height:100svh;
+      display:grid; place-items:center;
+      background: radial-gradient(circle at top, var(--bg1), var(--bg2));
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      padding:16px;
+    }
+    .card{
+      width:min(720px, 94vw);
+      background:var(--card);
+      backdrop-filter: blur(10px);
+      border-radius:24px;
+      box-shadow:0 18px 60px rgba(0,0,0,.12);
+      padding:22px 18px 26px;
+      text-align:center;
+    }
+    .flower{
+      width:min(320px, 82vw);
+      margin:0 auto 10px;
+      display:block;
+      filter: drop-shadow(0 12px 16px rgba(0,0,0,.10));
+      animation: float 2.6s ease-in-out infinite;
+    }
+    @keyframes float{
+      0%,100%{ transform: translateY(0) rotate(-1deg); }
+      50%{ transform: translateY(-8px) rotate(1deg); }
+    }
+    h1{
+      margin:10px 0 6px;
+      font-size: clamp(26px, 4vw, 44px);
+      color:var(--txt);
+      letter-spacing:.2px;
+    }
+    p{
+      margin:0;
+      font-size: 14px;
+      color:var(--muted);
+    }
+    .btn{
+      margin-top:14px;
+      border:none;
+      padding:12px 16px;
+      border-radius:999px;
+      font-weight:900;
+      cursor:pointer;
+      color:#fff;
+      background: linear-gradient(90deg, var(--pink), var(--pink2));
+      box-shadow:0 10px 24px rgba(0,0,0,.14);
+      transition: transform .12s ease, filter .12s ease;
+    }
+    .btn:hover{ transform: translateY(-1px); filter: brightness(1.03); }
+    .note{
+      display:none;
+      margin-top:14px;
+      background: rgba(255,255,255,.7);
+      border:1px solid rgba(0,0,0,.06);
+      border-radius:18px;
+      padding:12px 14px;
+      font-weight:800;
+      color:var(--txt);
+      animation: pop .25s ease;
+    }
+    @keyframes pop{
+      from{ transform: scale(.98); opacity:0;}
+      to{ transform: scale(1); opacity:1;}
+    }
+  </style>
+</head>
+
+<body>
+  <main class="card">
+    <!-- Cute flower (SVG) -->
+    <svg class="flower" viewBox="0 0 360 360" xmlns="http://www.w3.org/2000/svg" aria-label="flower">
+      <defs>
+        <radialGradient id="petal" cx="50%" cy="40%" r="70%">
+          <stop offset="0" stop-color="#ffd1e0"/>
+          <stop offset="1" stop-color="#ff4d7d"/>
+        </radialGradient>
+        <radialGradient id="center" cx="40%" cy="35%" r="70%">
+          <stop offset="0" stop-color="#fff4b8"/>
+          <stop offset="1" stop-color="#ffbf1f"/>
+        </radialGradient>
+        <linearGradient id="stem" x1="0" x2="0" y1="0" y2="1">
+          <stop offset="0" stop-color="#3cb371"/>
+          <stop offset="1" stop-color="#2e8b57"/>
+        </linearGradient>
+      </defs>
+
+      <!-- petals -->
+      <g transform="translate(180 150)">
+        <g>
+          <ellipse cx="0" cy="-70" rx="58" ry="86" fill="url(#petal)"/>
+          <ellipse cx="0" cy="-70" rx="45" ry="68" fill="rgba(255,255,255,.18)"/>
+        </g>
+        <g transform="rotate(45)">
+          <ellipse cx="0" cy="-70" rx="58" ry="86" fill="url(#petal)"/>
+          <ellipse cx="0" cy="-70" rx="45" ry="68" fill="rgba(255,255,255,.18)"/>
+        </g>
+        <g transform="rotate(90)">
+          <ellipse cx="0" cy="-70" rx="58" ry="86" fill="url(#petal)"/>
+          <ellipse cx="0" cy="-70" rx="45" ry="68" fill="rgba(255,255,255,.18)"/>
+        </g>
+        <g transform="rotate(135)">
+          <ellipse cx="0" cy="-70" rx="58" ry="86" fill="url(#petal)"/>
+          <ellipse cx="0" cy="-70" rx="45" ry="68" fill="rgba(255,255,255,.18)"/>
+        </g>
+        <g transform="rotate(180)">
+          <ellipse cx="0" cy="-70" rx="58" ry="86" fill="url(#petal)"/>
+          <ellipse cx="0" cy="-70" rx="45" ry="68" fill="rgba(255,255,255,.18)"/>
+        </g>
+        <g transform="rotate(225)">
+          <ellipse cx="0" cy="-70" rx="58" ry="86" fill="url(#petal)"/>
+          <ellipse cx="0" cy="-70" rx="45" ry="68" fill="rgba(255,255,255,.18)"/>
+        </g>
+        <g transform="rotate(270)">
+          <ellipse cx="0" cy="-70" rx="58" ry="86" fill="url(#petal)"/>
+          <ellipse cx="0" cy="-70" rx="45" ry="68" fill="rgba(255,255,255,.18)"/>
+        </g>
+        <g transform="rotate(315)">
+          <ellipse cx="0" cy="-70" rx="58" ry="86" fill="url(#petal)"/>
+          <ellipse cx="0" cy="-70" rx="45" ry="68" fill="rgba(255,255,255,.18)"/>
+        </g>
+
+        <!-- center -->
+        <circle cx="0" cy="0" r="46" fill="url(#center)"/>
+        <circle cx="-12" cy="-10" r="10" fill="rgba(255,255,255,.35)"/>
+      </g>
+
+      <!-- stem -->
+      <path d="M180 200
+               C190 240, 190 270, 180 320
+               C170 270, 170 240, 180 200Z"
+            fill="url(#stem)"/>
+
+      <!-- leaves -->
+      <path d="M165 255
+               C120 245, 115 215, 150 210
+               C170 208, 178 225, 175 240
+               C172 250, 170 254, 165 255Z"
+            fill="#2e8b57" opacity=".95"/>
+      <path d="M195 265
+               C240 255, 250 225, 215 220
+               C195 218, 185 235, 188 250
+               C190 260, 192 264, 195 265Z"
+            fill="#3cb371" opacity=".95"/>
+    </svg>
+
+    <h1>מה פרח כמוך עושה פה?</h1>
+    <p>טיפ: תלחצי על הכפתור 😊</p>
+
+    <button class="btn" id="btn">תגלי לי 💗</button>
+
+    <div class="note" id="note">
+      כי הוא בדיוק במקום שבו הוא אמור להיות — אצלי בלב 💘
+    </div>
+  </main>
+
+  <script>
+    const btn = document.getElementById("btn");
+    const note = document.getElementById("note");
+    btn.addEventListener("click", () => {
+      note.style.display = "block";
+      btn.style.display = "none";
+    });
+  </script>
+</body>
+</html>
